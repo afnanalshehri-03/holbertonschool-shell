@@ -15,3 +15,4 @@
 14-findthatword: Displays all lines containing the word root from /etc/passwd.
 15-countthatword: Counts the lines containing the word bin in /etc/passwd.
 16-whatsnext: Displays lines containing root and the three lines following each match in /etc/passwd.
+17-hidethisword: Displays all lines in /etc/passwd that do not contain the word bin.
