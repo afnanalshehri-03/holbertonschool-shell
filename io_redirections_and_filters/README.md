@@ -20,3 +20,4 @@
 19-AZ: Replaces all occurrences of A with Z and c with e from standard input.
 20-hiago: Removes all occurrences of the letters c and C from standard input.
 21-reverse: Reverses the characters of each input line.
+22-users_and_homes: Displays all usernames and their home directories from /etc/passwd, sorted alphabetically by username.
